@@ -1,0 +1,52 @@
+Ahana Agent - move with logic
+- Class file with header
+- Start with 5
+- Speed osciallating between fast & slow at set intervals (5 on, 5 off)
+- Seeking logic only within average radius of detection
+- If nothing in radius, choose random point to move to
+- Evolution: interval of fast speed increases, decreases, or agent dies
+
+Aanya Agent - move randomly, grab where you can
+- Class file with header
+- Start with 5
+- Move at average speed
+- No seeking logic, moves randomly
+- Collects within radius of detection, which is osciallating between big & small at set intervals (5 on, 5 off)
+- Evolution: interval of big radius increases, decreases, or agent dies
+
+Hybrid - osicillating speed (start at 5 on, 5 off), oscillating radius (start at 5 on, 5 off), with seeking logic:
+- Class file with header
+- if his food count for that simulation > best regular player, then 50% increase both intervals
+- if his food count for that simulation < average of all regular players, then die
+
+Evolution Formula (within each):
+1. 100% increase
+2. 50% increase
+3. no change
+4. 50% decrease
+5. dead
+
+Run 5 simulations total (worst case counts):
+1 simulation --> 8 left total
+- Regular formula
+2 simulations --> 6 left total
+- Remove no change
+3 simulations --> 4 left total
+- Remove 50% increase
+4 simulations --> 2 left total
+- Remove 50% decrease
+5 simulations --> 0 left total
+
+Visual Aids:
+- Ahana Agent - blue, agent & their radius
+- Aanya Agent - red, agent & their radius
+- Hybrid - agent purple, radii appropriate colors
+- How much food eaten by an agent: start light & get dark within that color gradient
+- Evolve up: flash green
+- Evolve down: flash black
+- Die: disappear
+
+Debugging:
+- Log/print food totals as they eat (incremental) with id
+
+*everything non-class, in game/runner
